@@ -1,0 +1,80 @@
+Build a full-stack project called “HealthMate – Sehat ka Smart Dost”.
+
+🎯 Goal:
+Create a bilingual (English + Roman Urdu) web app that helps users upload their medical reports, get AI summaries, and track their vitals over time.
+
+🧱 Tech Stack:
+- Frontend: Next.js + Tailwind CSS
+- Backend: Node.js + Express
+- Database: MongoDB (Atlas)
+- AI: Gemini 1.5 Pro (for reading PDFs/images and generating summaries)
+- File Storage: Cloudinary
+
+⚙️ Features:
+1. **Authentication (JWT)**
+   - User signup & login pages
+   - Protected dashboard routes
+
+2. **Report Upload**
+   - Upload PDF or image files
+   - Store file on Cloudinary
+   - Save file URL & metadata in MongoDB
+   - Statemangement system
+   - Also add family section for upload reports
+
+3. **Gemini AI Integration**
+   - Send uploaded file to Gemini model
+   - Get back a summary in English + Roman Urdu
+   - Highlight abnormal values in reports
+   - Save AI summary in MongoDB
+
+4. **Manual Vitals Tracking**
+   - User can manually enter BP, Sugar, Weight, and Notes
+   - Save each entry with date & time
+   - Display in a timeline view
+
+5. **Dashboard UI**
+   - Show all uploaded reports
+   - Show AI summaries with toggle (English ↔ Roman Urdu)
+   - Add Vitals button + view timeline chart
+
+6. **Security**
+   - JWT-protected APIs
+   - Signed URLs for files
+   - Disclaimer: “AI is for understanding only, not for medical advice.”
+
+7. **Deployment**
+   - Frontend on Vercel
+   - Backend on Render or Railway
+
+📂 Folder Structure:
+HealthMate/
+ ├── frontend/ (Next.js + Tailwind)
+ │     ├── pages/login.jsx
+ │     ├── pages/register.jsx
+ │     ├── pages/dashboard.jsx
+ │     ├── pages/upload.jsx
+ │     ├── pages/view-report.jsx
+ │     ├── pages/add-vitals.jsx
+ │     └── components/
+ └── backend/ (Node.js + Express)
+       ├── models/ (User, File, AiInsight, Vitals)
+       ├── routes/ (auth.routes.js, file.routes.js, ai.routes.js)
+       ├── controllers/
+       ├── db.js
+       ├── server.js
+       └── .env.example
+
+💬 Style:
+Simple, clean UI using Tailwind CSS.
+Use minimal colors (green + white theme).
+Keep all text bilingual (English + Roman Urdu).
+
+Output a working base project with sample dummy data and proper comments in the code.
+
+
+backend use node js (Express.js).  for mangodb key is
+DB_URI = mongodb+srv://hassanfarid667_db_user:aOWBDvOPXP0h5T76@cluster0.lawqm5l.mongodb.net/
+for cloudinary  CLOUDINARY_URL=cloudinary://<844393316994989>:<4D1A0U0n3i9zAawhJo-BqoOXKOs>@dnalokgcx  
+for gemini api GEMINI_API_KEY=AIzaSyBeHYMxbTpB-09g9huzQ3JnUpJH4rsYyJA
+
